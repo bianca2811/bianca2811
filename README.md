@@ -90,7 +90,8 @@ class BiancaOrihuela:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bianca2811&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&card_width=400" alt="Lenguajes más utilizados"/>
+<!-- Opción A: instancia alternativa de github-readme-stats -->
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=bianca2811&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=420" alt="Lenguajes más utilizados"/>
 
 </div>
 
