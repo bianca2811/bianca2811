@@ -1,4 +1,3 @@
-
 <!-- BANNER ROSA -->
 <div align="center">
 
@@ -25,7 +24,6 @@
 <div align="center">
 
 | ¡Hola! Soy Bianca Valerie Orihuela Sanchez <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"/> <br> Electrónica Industrial ⚡ | Estudiante de Ingeniería de Sistemas Computacionales 💻 |
-| :--- |
 
 </div>
 
