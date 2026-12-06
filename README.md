@@ -13,7 +13,7 @@
 
 <br/>
 
-<a href="https://bianca2811.github.io">
+<a href="https://bianca2811.github.io" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/💼_MI_PORTAFOLIO-C71585?style=for-the-badge&logoColor=white" alt="Mi portafolio"/>
 </a>
 
