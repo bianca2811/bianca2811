@@ -1,12 +1,12 @@
 <!-- BANNER ROSA -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB6C1,50:EC7AB5,100:C71585&height=200&section=header&text=Bianca%20Orihuela&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Electrónica%20Industrial%20%7C%20Ingeniería%20de%20Sistemas&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D8B4FE,50:A855F7,100:6B21A8&height=200&section=header&text=Bianca%20Orihuela&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Electr%C3%B3nica%20Industrial%20%7C%20Ingenier%C3%ADa%20de%20Sistemas&descAlignY=60&descSize=16" width="100%" />
 
 <!-- TEXTO ANIMADO -->
 <div align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&lines=Desarrolladora+en+formaci%C3%B3n+%F0%9F%92%BB;Apasionada+por+la+electr%C3%B3nica+%E2%9A%A1;Explorando+Sistemas+Embebidos+%F0%9F%A4%96;Dise%C3%B1ando+soluciones+tecnol%C3%B3gicas+%F0%9F%9A%80"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Desarrolladora+en+formaci%C3%B3n+%F0%9F%92%BB;Apasionada+por+la+electr%C3%B3nica+%E2%9A%A1;Explorando+Sistemas+Embebidos+%F0%9F%A4%96;Dise%C3%B1ando+soluciones+tecnol%C3%B3gicas+%F0%9F%9A%80"
     alt="Typing SVG"
   />
 </div>
@@ -14,7 +14,7 @@
 <br/>
 
 <a href="https://bianca2811.github.io" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/💼_MI_PORTAFOLIO-C71585?style=for-the-badge&logoColor=white" alt="Mi portafolio"/>
+  <img src="https://img.shields.io/badge/💼_MI_PORTAFOLIO-7E22CE?style=for-the-badge&logoColor=white" alt="Mi portafolio"/>
 </a>
 
 </div>
@@ -113,6 +113,6 @@ class BiancaOrihuela:
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB6C1,50:EC7AB5,100:C71585&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D8B4FE,50:A855F7,100:6B21A8&height=100&section=footer" width="100%"/>
 
 </div>
